@@ -1,0 +1,18 @@
+{
+  "name": "causal",
+  "version": "0.2.0",
+  "description": "Prepare data, design, estimate and read out causal analyses using the Causal Agent Platform MCP tools. Confirmations stay with the user; overriding failed assumptions stays in the portal.",
+  "author": {
+    "name": "S-Curve Data"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Causal",
+    "shortDescription": "Estimate causal effects and show the evidence.",
+    "longDescription": "Shared workflow instructions for an independently configured Causal Agent Platform MCP connection: data checks, variable and DAG confirmation, assumption checks, estimation, robustness and readout. Confirmations are the user's, and overriding failed assumptions stays in the portal.",
+    "developerName": "S-Curve Data",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "What is the effect of my treatment on my outcome, and can I trust it?"
+  }
+}

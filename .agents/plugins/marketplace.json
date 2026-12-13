@@ -1,0 +1,16 @@
+{
+  "name": "s-curve-causal",
+  "interface": {
+    "displayName": "Causal Agent"
+  },
+  "plugins": [
+    {
+      "name": "causal",
+      "source": {
+        "source": "local",
+        "path": "./plugins/causal"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

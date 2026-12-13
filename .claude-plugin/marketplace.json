@@ -1,0 +1,16 @@
+{
+  "name": "s-curve-causal",
+  "owner": {
+    "name": "S-Curve Data"
+  },
+  "metadata": {
+    "description": "Investigate the effect of an intervention, check the design and review uncertainty in Claude Code or Codex."
+  },
+  "plugins": [
+    {
+      "name": "causal",
+      "source": "./plugins/causal",
+      "description": "Prepare data, design, estimate and read out causal analyses using the Causal Agent Platform MCP tools. Confirmations stay with the user; overriding failed assumptions stays in the portal."
+    }
+  ]
+}
