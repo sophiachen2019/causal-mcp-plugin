@@ -18,6 +18,12 @@ Open `/mcp`, select **causal**, choose **Authenticate** and sign in with your in
 
 ## Codex
 
+Already installed from the public repository? Run `codex plugin marketplace upgrade s-curve-causal` and then `codex plugin add causal@s-curve-causal`.
+
+If Codex says this marketplace already uses a different source, check your configured source first. Only if it is the old private `sophiachen2019/causal-plugin` marketplace, run `codex plugin marketplace remove s-curve-causal` before the commands below. This leaves the separate MCP connection in place.
+
+For a new installation or migration, run
+
 ```sh
 codex plugin marketplace add https://github.com/sophiachen2019/causal-mcp-plugin.git
 codex plugin add causal@s-curve-causal
