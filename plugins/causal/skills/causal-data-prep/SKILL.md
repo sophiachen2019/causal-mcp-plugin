@@ -87,3 +87,5 @@ When the data is ready, the next job is `causal-design` (variables, DAG, method)
 ## Recover
 
 `No dataset` or `No session`: call `list_datasets` or `create_session` rather than guessing ids. A step reporting `blocked` lists the missing prerequisite; run that step first. On an authentication failure ask the user to reconnect; never ask for a token in chat.
+
+Before CSV approval, explain the preview effect. Existing sessions retain their data and analysis of the import starts in a new session.

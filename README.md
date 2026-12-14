@@ -23,7 +23,19 @@ codex plugin marketplace add https://github.com/sophiachen2019/causal-mcp-plugin
 codex plugin add causal@s-curve-causal
 ```
 
-Merge the [server settings](plugins/causal/clients/private-pilot/codex.toml) into `~/.codex/config.toml` once. Keep existing entries for other agents. Run `codex mcp login causal`, complete Google sign-in and open a new chat.
+Register the hosted service once. If `codex mcp get causal` already shows the URL below, keep your existing configuration. For a new connection, run
+
+```sh
+codex mcp add causal --url https://causal-mcp-oauth-154742125932.us-central1.run.app/mcp/
+```
+
+Complete Google sign-in if prompted. Check the connection with `codex mcp list`. If the server is listed but needs authorization, run `codex mcp login causal`. For slow runs, the [optional server settings](plugins/causal/clients/private-pilot/codex.toml) include longer timeouts. Keep only one entry for this server.
+
+Open a fresh chat and ask “Check my causal connection, list the demos and verify that CSV preview is available. Do not upload anything.”
+
+- Missing server? Check `codex mcp get causal` before adding it.
+- OAuth discovery error or HTTP 500? Wait a moment and retry `codex mcp login causal` once. An invitation error means you should check the approved Google email.
+- Signed in but CSV preview is missing? Refresh the MCP connection and open a new chat. Verify `preview_csv_import` is listed before reinstalling.
 
 ## First check
 

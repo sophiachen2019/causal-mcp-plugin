@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "causal",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Prepare data, design, estimate and read out causal analyses using the Causal Agent Platform MCP tools. Confirmations stay with the user; overriding failed assumptions stays in the portal.",
   "author": {
     "name": "S-Curve Data"

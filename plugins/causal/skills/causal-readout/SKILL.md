@@ -95,3 +95,5 @@ When asked for a write-up, summary, memo or report, use this structure, with eve
 ## Recover
 
 `No session` or `No artifact`: ask for the right id or call `list_artifacts`. If no estimate exists yet, say what step would produce one (`causal-analysis`) rather than describing one. On an authentication failure ask the user to reconnect; never ask for a token in chat.
+
+Read the final_report summary directly in Codex. Lead with any pre-launch divergence. Distinguish structural readiness from parallel trends and name checks that did not run.
