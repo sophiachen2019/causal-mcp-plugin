@@ -1,10 +1,10 @@
-# Causal Agent private pilot
+# Causal Agent plugin
 
 Investigate the effect of an intervention, check the design and review uncertainty in Claude Code or Codex.
 
 ## Before you start
 
-Anyone can install this public plugin. [Request private MCP access](https://www.scurvedata.com/causal-agent/#pilot) with the Google account you’ll use to sign in. Wait for approval before connecting. Use synthetic test data only.
+Install the plugin in Claude Code or Codex, then sign in with a verified Google account. Your personal workspace opens automatically. Use synthetic test data only.
 
 ## Claude Code
 
@@ -14,7 +14,7 @@ Anyone can install this public plugin. [Request private MCP access](https://www.
 /reload-plugins
 ```
 
-Open `/mcp`, select **causal**, choose **Authenticate** and sign in with your invited Google account.
+Open `/mcp`, select **causal**, choose **Authenticate** and sign in with your Google account.
 
 ## Codex
 
@@ -40,7 +40,7 @@ Complete Google sign-in if prompted. Check the connection with `codex mcp list`.
 Open a fresh chat and ask “Check my causal connection, list the demos and verify that CSV preview is available. Do not upload anything.”
 
 - Missing server? Check `codex mcp get causal` before adding it.
-- OAuth discovery error or HTTP 500? Wait a moment and retry `codex mcp login causal` once. An invitation error means you should check the approved Google email.
+- OAuth discovery error or HTTP 500? Wait a moment and retry `codex mcp login causal` once.
 - Signed in but CSV preview is missing? Refresh the MCP connection and open a new chat. Verify `preview_csv_import` is listed before reinstalling.
 
 ## First check
@@ -51,7 +51,7 @@ Choose a synthetic demo, describe the intervention and outcome, and review the p
 
 ## Troubleshooting
 
-If installation fails, check the marketplace URL and your connection to GitHub. If Google sign-in fails, check the invited email and reconnect from your client. Keep credentials out of chat.
+If installation fails, check the marketplace URL and your connection to GitHub. If Google sign-in fails, check your Google account and reconnect from your client. Keep credentials out of chat.
 
 ## CSV testing and feedback
 
